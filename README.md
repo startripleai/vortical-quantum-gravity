@@ -33,7 +33,7 @@ VLD replaces the continuous pseudo-Riemannian spacetime manifold with a discrete
 
 ## 🛠️ Repository Architecture & Documentation Matrix
 
-Deep-dive mathematical sheets and simulation assets are partitioned across specialized modules:
+Mathematical sheets and simulation assets are partitioned across specialized modules:
 
 * [`Technical_Specification.md`](Technical_Specification.md): The technical specification and core documentation repository for the Vortical Lattice Dynamics (VLD) framework.
 * [`GRAVITY.md`](GRAVITY.md): Governs covariant field transformations, Jordan-frame actions, and lattice strain calculations.
